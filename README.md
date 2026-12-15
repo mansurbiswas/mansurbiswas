@@ -11,10 +11,11 @@ I believe in learning by building real-world projects and turning ideas into pra
 ## 🚀 About Me
 
 - 💻 Aspiring Software Developer.
+- 🐍 Currently learning Python.
 - 📱 Exploring Flutter & Mobile App Development.
 - 🤖 Interested in Artificial Intelligence.
+- ☁️ Exploring Backend Technologies.
 - 🌱 Continuously learning new technologies.
-- 🛠️ Building real-world projects.
 - 🎯 My goal is to become a skilled Software Engineer.
 
 ---
@@ -23,9 +24,11 @@ I believe in learning by building real-world projects and turning ideas into pra
 
 **Currently Learning & Exploring**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -34,6 +37,7 @@ I believe in learning by building real-world projects and turning ideas into pra
 ## 📌 Featured Project
 
 ### 🛒 Direct Haat
+
 A multi-category marketplace application designed to connect buyers and sellers.
 
 - Mobile application development with Flutter.
