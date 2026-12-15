@@ -64,3 +64,25 @@ To become a professional software engineer by consistently learning, building me
 ### ✨ Building Today, Innovating Tomorrow.
 
 **Thanks for visiting my profile!** ⭐
+
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://instagram.com/mansur.biswas">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://www.facebook.com/profile.php?id=100080978866776">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mansur-biswas-393871456/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://x.com/MansurBiswas786">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://www.threads.com/@mansur.biswas">
+    <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" />
+  </a>
+</p>
+
